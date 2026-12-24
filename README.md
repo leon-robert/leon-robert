@@ -23,7 +23,3 @@ Working through a structured, hands-on path to production-grade n8n.
 <h3>Off the clock</h3>
 
 Motorcycles, and building things that don't need an on/off switch.
-
-<h3>Get in touch</h3>
-
-[your website] · [your email] · [your LinkedIn]
